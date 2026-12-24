@@ -1,35 +1,35 @@
-# 🎄 Un cadeau de Noël ❤️
+# 🎄 Un cadeau de Noël pour Melshi ❤️
 
-Site statique : écran « cadeau » avec chant de Noël et neige, notre histoire, photos, vidéos,
-lettre, souhait de Noël, compte à rebours et la grande demande.
+Site statique : écran « cadeau » avec chant de Noël et neige, notre histoire, photos, vidéo,
+lettre, souhait de Noël, vœux pour l'an prochain, compte à rebours et la grande demande.
+
+En ligne : https://vainqueurilunga.github.io/noel_melshi/
 
 ## Personnaliser
 
-Tout se règle dans **`code/config.js`** (prénoms, photos, vidéos, musique, WhatsApp).
+Tout se règle dans **`config.js`** (prénoms, photos, vidéos, musique, WhatsApp).
 
 | Quoi | Où déposer le fichier | Puis dans `config.js` |
 |---|---|---|
-| Photos | `code/photos/` | ajouter `{ src: "photos/nom.jpg", caption: "..." }` dans `photos` |
-| Vidéos | `code/videos/` (.mp4, < 50 Mo) | ajouter `{ src: "videos/nom.mp4", caption: "..." }` dans `videos` |
-| Chant de Noël | `code/music/noel.mp3` | rien à faire (sinon un « Jingle Bells » de secours joue) |
-| Musique du « Oui » | `code/music/amoureux.mp3` | déjà en place |
+| Photos | `photos/` | ajouter `{ src: "photos/nom.jpg", caption: "..." }` dans `photos` |
+| Vidéos | `videos/` (.mp4, < 50 Mo) | ajouter `{ src: "videos/nom.mp4", caption: "..." }` dans `videos` |
+| Chant de Noël | `music/noel.mp3` | rien à faire (sinon un « Jingle Bells » de secours joue) |
+| Musique du « Oui » | `music/amoureux.mp3` | déjà en place |
 
-Les sections Photos et Vidéos se masquent toutes seules si leur liste est vide.
-Les textes (histoire, lettre, souhait, question) se modifient directement dans `code/index.html`.
+Les textes (histoire, lettre, souhait, vœux, question) se modifient directement dans `index.html`.
 
 ## Tester en local
 
 ```bash
-cd code && python3 -m http.server 8000
-# puis ouvrir http://localhost:8000
+python3 -m http.server 8000
+# puis ouvrir http://localhost:8000 dans Chrome ou Firefox
 ```
 
-## Mettre en ligne sur GitHub Pages
+## Mettre en ligne (GitHub Pages)
 
-1. Crée un dépôt sur GitHub et pousse ce dossier (branche `main`).
-2. Sur GitHub : **Settings → Pages → Source : GitHub Actions**.
-3. Le workflow `.github/workflows/pages.yml` publie le dossier `code/` à chaque push.
-   L'adresse s'affiche dans l'onglet **Actions** (du type `https://<pseudo>.github.io/<depot>/`).
+1. Pousser sur la branche `main`.
+2. Sur GitHub : **Settings → Pages → Source : Deploy from a branch → `main` / `(root)`**.
+3. Le site se met à jour 1 à 2 minutes après chaque push.
 
 ⚠️ Le site est public : ne mets aucun mot de passe dans `config.js`.
 GitHub refuse les fichiers de plus de 100 Mo : compresse les vidéos si besoin.
