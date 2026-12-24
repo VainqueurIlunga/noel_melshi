@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Un cadeau de Noël pour Melshi 🎁❤️">
+  <meta name="theme-color" content="#0b1026">
+  <meta property="og:title" content="🎁 Un cadeau de Noël pour Melshi">
+  <meta property="og:description" content="Ouvre-le… ❤️">
+  <meta property="og:image" content="photos/photo2.jpg">
+  <title>🎄 Un cadeau pour Melshi ❤️</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- Neige -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- ============ ÉCRAN D'OUVERTURE : LE CADEAU ============ -->
+  <div id="intro" class="intro" role="dialog" aria-label="Ouvre ton cadeau">
+    <div class="intro-inner">
+      <p class="intro-small">Joyeux Noël</p>
+      <h1 class="intro-name" data-her-name>Melshi</h1>
+      <button id="giftBtn" class="gift" aria-label="Ouvrir le cadeau">
+        <span class="gift-lid"><span class="gift-bow"></span></span>
+        <span class="gift-box"></span>
+      </button>
+      <p class="intro-hint">Ce cadeau t'attend sous le sapin…<br>Touche-le pour l'ouvrir 🎁<br><span>(monte le son 🔊)</span></p>
+    </div>
+  </div>
+
+  <!-- Lecteur musique -->
+  <button id="musicBtn" class="music-btn" aria-label="Musique : pause / lecture">
+    <span class="music-on">♫</span><span class="music-off">🔇</span>
+  </button>
+
+  <!-- Navigation par points -->
+  <nav class="dots" aria-label="Sections">
+    <a href="#hero" title="Accueil"></a>
+    <a href="#story" title="Notre histoire"></a>
+    <a href="#gallery" title="Photos"></a>
+    <a href="#videos" title="Vidéo"></a>
+    <a href="#letter" title="Lettre"></a>
+    <a href="#wish" title="Souhait de Noël"></a>
+    <a href="#newyear" title="Vœu pour l'an prochain"></a>
+    <a href="#countdown" title="Compte à rebours"></a>
+    <a href="#proposal" title="La question"></a>
+  </nav>
+
+  <main>
+    <!-- ============ 1. ACCUEIL ============ -->
+    <section id="hero" class="section hero">
+      <div class="garland" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <div class="tree" aria-hidden="true">🎄</div>
+        <p class="script">Joyeux Noël, <span data-her-name>Melshi</span></p>
+        <h1 class="hero-title">Aujourd'hui, j'ai quelque chose d'important à te dire…</h1>
+        <p class="hero-sub">Pendant que le monde allumera ses guirlandes, moi, c'est mon cœur que j'allume deja  pour toi.</p>
+        <a href="#story" class="btn btn-primary">Découvrir ❤️</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">↓</div>
+    </section>
+
+    <!-- ============ 2. NOTRE HISTOIRE ============ -->
+    <section id="story" class="section">
+      <header class="section-header reveal">
+        <h2>Notre Histoire</h2>
+        <div class="header-line"></div>
+      </header>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-marker">🌟</span>
+          <div class="card timeline-content">
+            <h3>Le jour où tu es apparue</h3>
+            <p>Je n'ai rien vu venir. Un regard, quelques mots… et sans prévenir, mon cœur a appris un nouveau prénom&nbsp;: <span data-her-name>Melshi</span>.</p>
+            <span class="timeline-date">Le début de tout</span>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-marker">💬</span>
+          <div class="card timeline-content">
+            <h3>Nos conversations</h3>
+            <p>Il y a les jours où l'on parle pendant des heures, où les rires arrivent sans prévenir… et puis il y a ceux où tu disparais sans laisser de trace 🙈. Mais chaque fois que ton nom réapparaît sur mon écran, mon cœur sourit inconsciement.</p>
+            <span class="timeline-date">Entre longues discussions et petits silences</span>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-marker">💜</span>
+          <div class="card timeline-content">
+            <h3>Ce bal en violet</h3>
+            <p>Toi et moi, côte à côte, habillés de la même couleur, comme si le ciel avait déjà choisi pour nous. Ce soir-là, tu brillais plus que toutes les lumières de la salle.</p>
+            <span class="timeline-date">Un souvenir gravé</span>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-marker">🎄</span>
+          <div class="card timeline-content">
+            <h3>Ce Noël</h3>
+            <p>Le plus beau moment de l'année pour t'offrir la chose la plus sincère que je possède&nbsp;: mon cœur.</p>
+            <span class="timeline-date">Aujourd'hui</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ 3. PHOTOS ============ -->
+    <section id="gallery" class="section">
+      <header class="section-header reveal">
+        <h2>Toi, en Lumière</h2>
+        <div class="header-line"></div>
+      </header>
+      <div id="galleryGrid" class="gallery"></div>
+      <p class="section-note reveal">✨ Touche une photo pour l'agrandir ✨</p>
+    </section>
+
+    <!-- ============ 4. VIDÉO ============ -->
+    <section id="videos" class="section section-compact">
+      <header class="section-header reveal">
+        <h2>Ta Voix</h2>
+        <div class="header-line"></div>
+      </header>
+      <div id="videoGrid" class="videos"></div>
+    </section>
+
+    <!-- ============ 5. CITATIONS ============ -->
+    <section id="quotes" class="section section-compact">
+      <div class="quotes">
+        <blockquote class="card quote reveal" data-text="Il y a des prénoms qu'on prononce, et d'autres qu'on garde au fond du cœur. Le tien, c'est Melshi."></blockquote>
+        <blockquote class="card quote reveal" data-text="Ton sourire a ce pouvoir rare : changer une journée ordinaire en souvenir."></blockquote>
+        <blockquote class="card quote reveal" data-text="De toutes les lumières de Noël, tu restes ma préférée. 🎄"></blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 6. LETTRE ============ -->
+    <section id="letter" class="section">
+      <header class="section-header reveal">
+        <h2>Une Lettre Pour Toi</h2>
+        <div class="header-line"></div>
+      </header>
+
+      <div class="letter reveal">
+        <div class="letter-paper">
+          <p class="letter-line">Chère <span data-her-name>Melshi</span>,</p>
+          <p class="letter-line">En ces jours de fête, pendant que la ville se pare de guirlandes et de couleurs, c'est mon cœur qui s'illumine en pensant à toi.</p>
+          <p class="letter-line">Je ne sais pas exactement à quel moment c'est arrivé. Peut-être dans un éclat de rire, peut-être dans un simple «&nbsp;bonne nuit&nbsp;». Mais un jour, j'ai compris que tu étais devenue ma pensée préférée.</p>
+          <p class="letter-line">J'aime ta douceur, ton intelligence, ta façon d'avancer avec grâce et la lumière que tu laisses partout où tu passes. J'aime ta spiritualité, cette foi qui t'habite et qui rend ton cœur si beau. Et j'aime découvrir, jour après jour, tout ce que nous avons en commun, comme si nos chemins étaient faits pour se rejoindre.</p>
+          <p class="letter-line">Tu me donnes envie d'être meilleur, plus patient, plus vrai. Avec toi, même le silence a quelque chose de beau.</p>
+          <p class="letter-line">Je n'ai pas de grands discours, seulement un cœur sincère qui rêve d'écrire la suite de notre histoire à tes côtés.</p>
+          <p class="letter-line">Avec tout mon amour,</p>
+          <p class="letter-line letter-signature" data-from-name>Celui qui t'aime</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. SOUHAIT DE NOËL ============ -->
+    <section id="wish" class="section wish-section">
+      <header class="section-header reveal">
+        <h2>Mon Souhait de Noël</h2>
+        <div class="header-line"></div>
+      </header>
+
+      <div class="wish-wrap">
+        <div class="card wish-card reveal">
+          <div class="wish-stamp" aria-hidden="true">🎅</div>
+          <p class="wish-to">Cher Père Noël,</p>
+          <p>Cette année, je ne t'écris pas pour une montre, ni pour des chaussures, ni pour un nouveau téléphone.</p>
+          <p>Mon souhait est plus simple, et pourtant plus précieux que tout ce que ton traîneau pourrait porter&nbsp;:</p>
+          <p class="wish-name"><span data-her-name>Melshi</span> ❤️</p>
+          <p>Fais que son sourire ne s'éteigne jamais, que ses rêves trouvent toujours leur chemin, et que, si elle le veut bien, je puisse marcher à ses côtés.</p>
+          <p>Le reste, promis, je m'en occupe.</p>
+          <p class="wish-sign">— <span data-from-name>Celui qui t'aime</span></p>
+        </div>
+
+        <div class="card wish-yours reveal">
+          <h3>Et toi, <span data-her-name>Melshi</span>, quel est ton souhait&nbsp;? ⭐</h3>
+          <p class="muted">Écris-le, puis touche l'étoile pour l'envoyer au ciel… et un peu à moi aussi.</p>
+          <textarea id="wishInput" rows="3" maxlength="300" placeholder="Mon souhait de Noël, c'est…"></textarea>
+          <div class="wish-actions">
+            <button id="wishBtn" class="btn btn-gold">⭐ Faire un vœu</button>
+            <a id="wishWhatsapp" class="btn btn-ghost hidden" target="_blank" rel="noopener">Me l'envoyer 💌</a>
+          </div>
+          <p id="wishDone" class="wish-done hidden">Ton vœu est parti dans les étoiles ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. VŒU POUR L'AN PROCHAIN ============ -->
+    <section id="newyear" class="section">
+      <header class="section-header reveal">
+        <h2>Mon Vœu pour <span data-next-year>2027</span></h2>
+        <div class="header-line"></div>
+      </header>
+
+      <div class="card newyear-card reveal">
+        <p class="newyear-intro">Et quand minuit sonnera pour ouvrir <span data-next-year>2027</span>, voici ce que je te souhaite, <span data-her-name>Melshi</span>&nbsp;:</p>
+        <ul class="newyear-list">
+          <li class="reveal"><span>✨</span>Que tes rires soient plus nombreux que les étoiles du ciel.</li>
+          <li class="reveal"><span>🌱</span>Que chacun de tes projets fleurisse, et que tes efforts soient récompensés au centuple.</li>
+          <li class="reveal"><span>🕊️</span>Que la paix habite ton cœur, et que la santé t'accompagne chaque jour.</li>
+          <li class="reveal"><span>🌍</span>Que tes rêves t'emmènent loin, et qu'ils te ramènent toujours vers ceux qui t'aiment.</li>
+          <li class="reveal"><span>💜</span>Et que cette nouvelle année soit la première page d'une histoire que l'on écrira à deux.</li>
+        </ul>
+        <p class="newyear-end">Bonne année en avance, mon cadeau du ciel.</p>
+      </div>
+    </section>
+
+    <!-- ============ 9. COMPTE À REBOURS ============ -->
+    <section id="countdown" class="section section-compact">
+      <header class="section-header reveal">
+        <h2 id="countdownTitle">Avant Noël…</h2>
+        <div class="header-line"></div>
+      </header>
+      <div class="countdown reveal" id="countdownTimer">
+        <div class="cd-item"><span id="cd-days">00</span><small>Jours</small></div>
+        <div class="cd-item"><span id="cd-hours">00</span><small>Heures</small></div>
+        <div class="cd-item"><span id="cd-minutes">00</span><small>Minutes</small></div>
+        <div class="cd-item"><span id="cd-seconds">00</span><small>Secondes</small></div>
+      </div>
+      <p id="countdownDone" class="countdown-done hidden">🎄 C'est Noël ! Le moment parfait pour la grande question… 🎄</p>
+    </section>
+
+    <!-- ============ 10. LA DEMANDE ============ -->
+    <section id="proposal" class="section proposal">
+      <div class="proposal-content">
+        <div class="proposal-intro">
+          <p class="reveal"><span data-her-name>Melshi</span>, depuis quelque temps, tu occupes dans mon cœur une place que personne n'avait jamais prise.</p>
+          <p class="reveal">Chaque sourire, chaque conversation, chaque moment avec toi est devenu un trésor que je garde précieusement.</p>
+          <p class="reveal">Alors, en ce Noël, avec tout le courage de mon cœur, j'ose enfin te poser la question…</p>
+        </div>
+
+        <div class="ring reveal" aria-hidden="true">💝</div>
+        <h2 class="proposal-question reveal"><span data-her-name>Melshi</span>, veux-tu être ma copine&nbsp;et qu'on soit en couple&nbsp;? <span class="emoji">❤️</span></h2>
+
+        <div class="proposal-buttons reveal">
+          <button class="btn btn-yes" id="yesBtn">❤️ Oui</button>
+          <button class="btn btn-no" id="noBtn">💔 Non</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Fait avec ❤️ pour <span data-her-name>Melshi</span> — Noël <span id="year"></span>
+    </footer>
+  </main>
+
+  <!-- ============ LIGHTBOX PHOTOS ============ -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-label="Photo agrandie">
+    <button class="lb-close" aria-label="Fermer">✕</button>
+    <button class="lb-prev" aria-label="Photo précédente">‹</button>
+    <figure>
+      <img id="lbImg" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lb-next" aria-label="Photo suivante">›</button>
+  </div>
+
+  <!-- ============ MODALE : OUI ============ -->
+  <div id="successModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-emoji">🥰</div>
+      <h2>Tu viens de faire de moi l'homme le plus heureux du monde&nbsp;!</h2>
+      <p>Mon souhait de Noël vient de se réaliser, <span data-her-name>Melshi</span> ✨</p>
+      <div class="modal-actions">
+        <a id="yesWhatsapp" class="btn btn-whatsapp" target="_blank" rel="noopener">Envoyer ma réponse sur WhatsApp 💬</a>
+        <button class="btn btn-primary" data-open="certificateModal">Voir notre certificat 📜</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODALE : CERTIFICAT ============ -->
+  <div id="certificateModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content certificate-modal">
+      <div class="certificate">
+        <p class="cert-kicker">✦ Certificat Officiel ✦</p>
+        <p class="cert-text">Ceci certifie que</p>
+        <h3 data-cert-names>Franck Vainqueur &amp; Melshi</h3>
+        <p class="cert-text">sont officiellement en couple ❤️</p>
+        <p class="cert-text">depuis le</p>
+        <p id="certificateDate" class="cert-date"></p>
+        <p class="cert-sign">Signé sous le sapin, avec amour et sincérité 🎄</p>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="downloadCert">Télécharger 📥</button>
+        <button class="btn btn-ghost" data-close>Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODALE : NON ============ -->
+  <div id="refusalModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-emoji">🤍</div>
+      <h2>Je respecte ton choix, <span data-her-name>Melshi</span></h2>
+      <p>Merci d'avoir pris le temps de tout lire jusqu'ici.</p>
+      <p>Ton amitié reste l'un de mes plus beaux cadeaux. Joyeux Noël 🎄</p>
+      <div class="modal-actions">
+        <a id="noWhatsapp" class="btn btn-whatsapp" target="_blank" rel="noopener">Envoyer ma réponse sur WhatsApp 💬</a>
+        <button class="btn btn-ghost" data-close>Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="fx" aria-hidden="true"></div>
+
+  <audio id="audioNoel" loop preload="auto"></audio>
+  <audio id="audioAmour" loop preload="none"></audio>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
